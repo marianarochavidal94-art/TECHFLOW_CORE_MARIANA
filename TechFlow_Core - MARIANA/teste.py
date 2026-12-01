@@ -1,0 +1,2 @@
+print("TechFlow Core iniciado!")
+       
